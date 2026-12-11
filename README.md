@@ -37,6 +37,9 @@ This project focuses on analyzing pizza sales data using Microsoft Excel to iden
 ## Conclusion
 The dashboard provides an interactive way to explore pizza sales performance and supports data-driven business decisions.
 
+
 ## Dashboard Preview
-Pizza sales dashboard.png
+
+![Pizza Sales Dashboard](Pizza%20sales%20dashboard.png)
+
 
